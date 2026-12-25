@@ -1,0 +1,22 @@
+客户流失分析与预测 | Customer Churn Analytics
+
+1. 先双击 dashboard_preview.html（无需安装任何软件，浏览器里直接打开）。
+   左边有七个页面，包括模型对比、预测模拟、客户分群及留存策略。
+
+2. 完整项目：把整个 Customer_Churn_Analytics 文件夹解压到 D 盘。
+   使用 VS Code 打开这个文件夹（要看到 app.py）。
+   打开 Terminal，执行：
+       py -m pip install -r requirements.txt
+       py -m streamlit run app.py
+   不需要另外下载数据，也不需要重新训练模型。
+
+3. 将这个项目的全部内容上传到 GitHub 新仓库后，用 Streamlit Community Cloud 部署 app.py。
+   原始 UCI 数据是 CC BY 4.0 开放授权，请保留 DATA_SOURCE.md 的来源说明。
+   测试无痕浏览器免登录访问后，再把项目链接放在简历中。
+
+4. README.md 是项目主页内容；RESUME_BULLETS.md 是英文简历描述；
+   BUSINESS_INSIGHTS.md 提供业务结论与测试集模型结果；
+   outputs/sql 有实际执行的 12 组 SQL 查询结果。
+
+注意：这是公开历史数据集的独立个人项目，不是某电信公司的真实工作经历。
+模型在该历史数据上的结果不代表未来表现。

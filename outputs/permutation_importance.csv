@@ -1,0 +1,12 @@
+feature,mean,sd
+Complaint flag,0.23838,0.0426903
+Activity status,0.2373858,0.0205369
+Subscription months,0.0929414,0.0155678
+Seconds of use,0.073432,0.0093009
+Distinct called numbers,0.0469613,0.007173
+Call frequency,0.0431434,0.0073294
+Call failures,0.0353687,0.0063815
+Customer value (index),0.0134353,0.0039327
+SMS frequency,0.0046892,0.0042229
+Charge band,0.0016698,0.003316
+Tariff plan,-1.57e-05,3.25e-05
